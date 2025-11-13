@@ -1,0 +1,23 @@
+# Android & Gradle
+/.gradle
+/local.properties
+**/build/
+
+# Android Studio
+/.idea
+/*.iml
+
+# NDK & CMake
+/.cxx
+/.externalNativeBuild
+
+# Web / Node
+web/node_modules/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Keystore (never commit)
+*.jks
+*.keystore
